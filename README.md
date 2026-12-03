@@ -1,10 +1,12 @@
-![siegel-steinmetz de](https://github.com/happydesigns/siegel-steinmetz.de/assets/22038857/e83f6947-be87-47a8-bdde-c8073d100b11)
+# Siegel Steingestaltung
 
-# siegel-steinmetz.de
+The website for a stonemasonry studio in Neudenau, built with Nuxt and Nuxt UI.
+
+[![Siegel Steingestaltung homepage with navigation, introductory text, and a stonemason at work](.github/assets/home-desktop.jpg)](https://www.siegel-steinmetz.de/)
 
 ![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)
 
-Look at the [Content documentation](https://content.nuxt.com/) to learn more.
+[Visit the website](https://www.siegel-steinmetz.de/) · [Verification guide](docs/verification.md)
 
 ## Setup
 
@@ -42,3 +44,18 @@ pnpm preview
 ```
 
 Checkout the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+## Refresh README screenshots
+
+Run `pnpm exec playwright install chromium` once, then `pnpm media:readme`.
+It captures the real home page at fixed desktop and mobile sizes, writing
+review-only JPEGs beneath `artifacts/readme/`. The command does not commit
+or publish any images.
+
+Set `README_SCREENSHOT_BASE_URL` to capture an already running local preview
+or an explicitly selected HTTPS URL, and `README_SCREENSHOT_OUTPUT_DIR` to
+choose a different output directory. To refresh the README, review the output
+and replace `.github/assets/home-desktop.jpg` with the generated
+`home-desktop.jpg`. The mobile capture is for review only.
+Do not use the reference gallery in published screenshots: some photos
+include names and dates on the headstones.
