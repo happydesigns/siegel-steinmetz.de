@@ -42,3 +42,16 @@ pnpm preview
 ```
 
 Checkout the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+## Refresh README screenshots
+
+Run `pnpm exec playwright install chromium` once, then `pnpm media:readme`.
+It captures the real home page at fixed desktop and mobile sizes, writing
+review-only JPEGs beneath `artifacts/readme/`. The command does not commit
+or publish any images.
+
+Set `README_SCREENSHOT_BASE_URL` to capture an already running local preview
+or an explicitly selected HTTPS URL, and `README_SCREENSHOT_OUTPUT_DIR` to
+choose a different output directory. Review before replacing README images.
+Do not use the reference gallery in published screenshots: some photos
+include names and dates on the headstones.
