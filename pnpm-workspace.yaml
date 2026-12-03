@@ -12,7 +12,11 @@ overrides:
   "@ai-sdk/gateway@3": 3.0.145
   "@ai-sdk/provider-utils@4": 4.0.37
   "@mapbox/node-pre-gyp@2.0.3>tar": 8.0.2
-  semver@6: 6.3.0
+  cross-spawn@7: 7.1.2
+  node-forge@1: 1.4.4
+  semver@6: 6.3.2
+  terser@5: 5.51.4
+  ws@8: 8.23.1
 
 patchedDependencies:
   "@mapbox/node-pre-gyp@2.0.3": patches/@mapbox__node-pre-gyp@2.0.3.patch
@@ -22,24 +26,24 @@ catalogs:
   happydesigns:
     "@happydesigns/ui": 0.20.2
   icons:
-    "@iconify-json/lucide": ^1.2.155
+    "@iconify-json/lucide": ^1.2.163
     "@iconify-json/ph": ^1.2.2
   nuxt:
     "@nuxt/content": 3.17.0
     "@nuxt/eslint": 1.17.0
     "@nuxt/image": ^2.2.1
-    "@nuxt/scripts": ^1.3.12
+    "@nuxt/scripts": ^1.3.15
     "@nuxt/ui": 4.13.1
-    "@nuxthub/core": ^0.10.12
+    "@nuxthub/core": ^0.10.13
     "@nuxtjs/seo": 5.3.16
     nuxt: 4.7.1
     nuxt-studio: 1.8.2
     tailwindcss: 4.3.5
   tools:
     "@antfu/eslint-config": 9.1.0
-    "@nuxt/hints": ^1.1.5
+    "@nuxt/hints": ^1.1.6
     "@nuxt/test-utils": ^4.4.0
-    "@types/google.maps": ^3.66.10
+    "@types/google.maps": ^3.67.0
     "@types/node": 26.6.6
     "@vue/test-utils": ^2.6.0
     better-sqlite3: 12.11.1
