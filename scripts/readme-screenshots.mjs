@@ -24,7 +24,7 @@ const proxy = proxyURL
   : undefined
 
 const variants = [
-  { file: 'home-desktop.jpg', viewport: { width: 1440, height: 900 }, isMobile: false },
+  { file: 'home-desktop.jpg', viewport: { width: 1366, height: 700 }, isMobile: false },
   { file: 'home-mobile.jpg', viewport: { width: 390, height: 844 }, isMobile: true },
 ]
 
@@ -92,7 +92,7 @@ try {
         return hero instanceof HTMLImageElement && hero.complete && hero.naturalWidth > 0
       })
       await page.evaluate(() => document.fonts.ready.then(() => undefined))
-      await page.screenshot({ path: resolve(output, file), quality: 92, animations: 'disabled', caret: 'hide' })
+      await page.screenshot({ path: resolve(output, file), quality: 85, animations: 'disabled', caret: 'hide' })
     }
     finally {
       await context.close()

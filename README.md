@@ -2,7 +2,7 @@
 
 The website for a stonemasonry studio in Neudenau, built with Nuxt and Nuxt UI.
 
-[![Siegel Steingestaltung homepage shown in desktop browser and phone frames](.github/assets/site-preview.webp)](https://www.siegel-steinmetz.de/)
+[![Siegel Steingestaltung homepage with navigation, introductory text, and a stonemason at work](.github/assets/home-desktop.jpg)](https://www.siegel-steinmetz.de/)
 
 ![Nuxt UI](https://img.shields.io/badge/Made%20with-Nuxt%20UI-00DC82?logo=nuxt&labelColor=020420)
 
@@ -54,6 +54,8 @@ or publish any images.
 
 Set `README_SCREENSHOT_BASE_URL` to capture an already running local preview
 or an explicitly selected HTTPS URL, and `README_SCREENSHOT_OUTPUT_DIR` to
-choose a different output directory. Review before replacing README images.
+choose a different output directory. To refresh the README, review the output
+and replace `.github/assets/home-desktop.jpg` with the generated
+`home-desktop.jpg`. The mobile capture is for review only.
 Do not use the reference gallery in published screenshots: some photos
 include names and dates on the headstones.
