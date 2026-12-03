@@ -90,6 +90,9 @@ catalogs:
     mdclint:
       specifier: ^0.1.2
       version: 0.1.2
+    playwright:
+      specifier: 1.65.2
+      version: 1.65.2
     typescript:
       specifier: 6.0.3
       version: 6.0.3
@@ -213,7 +216,7 @@ importers:
         specifier: catalog:tools
         version: 0.1.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
       playwright:
-        specifier: 1.65.2
+        specifier: catalog:tools
         version: 1.65.2
       typescript:
         specifier: catalog:tools

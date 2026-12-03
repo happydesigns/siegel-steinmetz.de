@@ -55,7 +55,7 @@
     "happy-dom": "catalog:tools",
     "image-meta": "catalog:tools",
     "mdclint": "catalog:tools",
-    "playwright": "1.65.2",
+    "playwright": "catalog:tools",
     "typescript": "catalog:tools",
     "vitest": "catalog:tools",
     "vue-tsc": "catalog:tools",

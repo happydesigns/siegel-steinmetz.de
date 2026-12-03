@@ -10,8 +10,9 @@ const supplied = process.env.README_SCREENSHOT_BASE_URL
 const base = new URL(supplied || 'http://127.0.0.1:3839/')
 const output = resolve(process.env.README_SCREENSHOT_OUTPUT_DIR || 'artifacts/readme')
 const loopback = ['127.0.0.1', 'localhost', '[::1]'].includes(base.hostname)
-if (!(base.protocol === 'https:' || (base.protocol === 'http:' && loopback)) || base.username || base.password)
+if (!(base.protocol === 'https:' || (base.protocol === 'http:' && loopback)) || base.username || base.password) {
   throw new Error('Use an HTTPS site URL or a local HTTP server without credentials.')
+}
 
 const proxyURL = !loopback && process.env.HTTPS_PROXY ? new URL(process.env.HTTPS_PROXY) : undefined
 const proxy = proxyURL
@@ -42,21 +43,25 @@ try {
     })
     let lastError
     for (let attempt = 0; attempt < 90; attempt++) {
-      if (spawnError)
+      if (spawnError) {
         throw spawnError
-      if (server.exitCode !== null || server.signalCode !== null)
+      }
+      if (server.exitCode !== null || server.signalCode !== null) {
         throw new Error('The local Nuxt server exited before screenshots could start.')
+      }
       try {
         const response = await fetch(base, { signal: AbortSignal.timeout(2000) })
-        if (response.ok)
+        if (response.ok) {
           break
+        }
         lastError = new Error(`The local site returned ${response.status}.`)
       }
       catch (error) {
         lastError = error
       }
-      if (attempt === 89)
+      if (attempt === 89) {
         throw lastError
+      }
       await delay(500)
     }
   }
@@ -78,8 +83,9 @@ try {
     try {
       const page = await context.newPage()
       const response = await page.goto(base.href, { waitUntil: 'domcontentloaded' })
-      if (!response?.ok())
+      if (!response?.ok()) {
         throw new Error(`Site navigation failed: ${response?.status() ?? 'no response'}`)
+      }
       await page.getByRole('heading', { name: 'Herzlich Willkommen!', exact: true }).waitFor()
       await page.waitForFunction(() => {
         const hero = document.querySelector('main img')
