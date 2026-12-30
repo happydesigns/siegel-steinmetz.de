@@ -68,7 +68,7 @@ onMounted(() => {
 onBeforeUnmount(() => albumObserver?.disconnect())
 watch(selectedPath, revealSelectedAlbum, { flush: 'post' })
 
-const { data: currentAlbum, error } = await useAlbum(selectedPath)
+const { data: currentAlbum, error } = await usePageContent({ collection: 'albums', path: selectedPath })
 const images = computed(() => currentAlbum.value?.images ?? [])
 
 const GalleryComponent = computed(() => {
